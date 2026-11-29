@@ -209,7 +209,8 @@
     "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f": 1795757019.497165,
     "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1795792824.3518846,
     "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795900949.9484792,
-    "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795918718.5163038
+    "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795918718.5163038,
+    "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1795978237.190683
   },
   "tg_offset": 0,
   "welcomed": true,
@@ -233,7 +234,7 @@
     "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump": 1795648899.9095953
   },
   "heartbeat": {
-    "last": 1795948349.8870165,
+    "last": 1795978237.787173,
     "scans": 0,
     "checked": 0,
     "scout": 0,
