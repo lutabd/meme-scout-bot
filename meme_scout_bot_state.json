@@ -233,10 +233,10 @@
     "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump": 1795648899.9095953
   },
   "heartbeat": {
-    "last": 1795900950.6404958,
-    "scans": 1,
-    "checked": 156,
-    "scout": 1,
+    "last": 1795948349.8870165,
+    "scans": 0,
+    "checked": 0,
+    "scout": 0,
     "breakout": 0,
     "empty": 0
   }
