@@ -213,7 +213,8 @@
     "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1795978237.190683,
     "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796029716.0130591,
     "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796077524.764166,
-    "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796077525.872244
+    "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796077525.872244,
+    "7ZCm8WBN9aLa3o47SoYctU6iLdj7wkGG5SV2hE5CgtD5": 1796200235.0254729
   },
   "tg_offset": 0,
   "welcomed": true,
@@ -238,7 +239,7 @@
     "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796077523.2034206
   },
   "heartbeat": {
-    "last": 1796122844.303425,
+    "last": 1796200235.0265574,
     "scans": 0,
     "checked": 0,
     "scout": 0,
